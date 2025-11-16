@@ -23,7 +23,7 @@ func initConfig() Config {
 		Port:       getEnv("PORT", "8080"),
 		DBUser:     getEnv("DB_USER", "root"),
 		DBName:     getEnv("DB_NAME", "maindb"),
-		DBPassword: getEnv("DB_PASSWORD", "Lucawasd1004"),
+		DBPassword: getEnv("DB_PASSWORD", "yourpassword"),
 		DBAddress:  fmt.Sprintf("%s:%s", getEnv("DB_HOST", "127.0.0.1"), getEnv("DB_PORT", "3306")),
 		JWTSecret:  getEnv("JWT_SECRET", "randomjwtsecretkey"),
 	}
